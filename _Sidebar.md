@@ -28,6 +28,9 @@
 
 * [唐巧对 sqlite 的封装](https://github.com/QiuZhiFei/YTKKeyValueStore)
 
+#### 项目
+* [豆瓣妹子](https://github.com/QiuZhiFei/Meizi)
+
 #### 其他
 * [leanCloud demo](https://github.com/QiuZhiFei/ios-sdk-demos)
 * [开源的 mac editor](https://github.com/QiuZhiFei/CotEditor)
