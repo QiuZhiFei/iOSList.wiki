@@ -13,6 +13,9 @@
 * [AES 加密](https://github.com/QiuZhiFei/AES)
 * [ object io 的 demo](https://github.com/QiuZhiFei/objcio-compilation)
 
+##### 书
+* [core-animation 翻译书籍](https://github.com/QiuZhiFei/iOS-Core-Animation-Advanced-Techniques)
+
 #### 一时兴起，后续查看
 * [iOS8 通知栏扩展](https://github.com/QiuZhiFei/iphoneExtension)
 * [iOS8 效果demo](https://github.com/QiuZhiFei/iOS8-Sampler)
@@ -37,11 +40,14 @@
 * [一个成型的mac插件](https://github.com/QiuZhiFei/docpeek)
 * [一个很成熟的mac插件](https://github.com/QiuZhiFei/frenzy)
 * [mac 快捷键插件](https://github.com/QiuZhiFei/ShiftIt)
+* [通过 USB 让 mac 与 iPhone 通信](https://github.com/QiuZhiFei/peertalk)
 
 ### swift
 
 * [swift一个简单的程序](https://github.com/QiuZhiFei/FoodPin)
+* [swift的一个简单的天气程序](https://github.com/QiuZhiFei/SwiftWeather)
 * [fir-fox 的 swift](https://github.com/QiuZhiFei/firefox-ios)
+* [Swift语言指南](https://github.com/QiuZhiFei/SwiftGuide)
 
 ### php
 * [thinkphp demo](https://github.com/QiuZhiFei/thinkphp)
