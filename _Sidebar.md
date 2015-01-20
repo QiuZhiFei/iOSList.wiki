@@ -25,7 +25,7 @@
 #### UI 效果
 
 * [html label扩展](https://github.com/QiuZhiFei/RTLabel)
-
+* [label 支持超链接](https://github.com/QiuZhiFei/CXAHyperlinkLabel)
 
 #### 数据库
 
