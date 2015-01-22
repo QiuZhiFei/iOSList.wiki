@@ -34,6 +34,8 @@
 #### 项目
 * [豆瓣妹子](https://github.com/QiuZhiFei/Meizi)
 
+#### 工具
+* [查看项目中的 fps ](https://github.com/QiuZhiFei/KMCGeigerCounter)
 #### 其他
 * [leanCloud demo](https://github.com/QiuZhiFei/ios-sdk-demos)
 * [开源的 mac editor](https://github.com/QiuZhiFei/CotEditor)
