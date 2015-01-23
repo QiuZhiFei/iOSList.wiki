@@ -36,6 +36,7 @@
 
 #### 工具
 * [查看项目中的 fps ](https://github.com/QiuZhiFei/KMCGeigerCounter)
+* [快速图片缓存策略](https://github.com/QiuZhiFei/FastImageCache)
 
 #### 其他
 * [leanCloud demo](https://github.com/QiuZhiFei/ios-sdk-demos)
